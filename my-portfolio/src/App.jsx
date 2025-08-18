@@ -43,17 +43,17 @@ const PROJECTS = [
       "Full‑stack fitness tracker with charts, PR history, and program templates. Built to be fast, offline‑friendly, and easy to use.",
     tech: ["React", "TypeScript", "Node", "PostgreSQL", "Recharts"],
     image:
-      "https://images.unsplash.com/photo-1519567241046-7f570eee3a1a?auto=format&fit=crop&w=1600&q=80",
+      "/RepVault.png",
     link: "https://jacobball317.github.io/RepVault/",
     repo: "https://github.com/jacobball317/RepVault",
   },
   {
-    title: "Camera DeepFake Detector",
+    title: "DeepFake Detector",
     desc:
-      "Lightweight deepfake detection pipeline: face detection, feature extraction, classifier, and temporal consistency module.",
+      "Led a team of 4 to develop a lightweight deepfake detection pipeline: face detection, feature extraction, classifier, and temporal consistency module.",
     tech: ["Python", "TensorFlow", "OpenCV", "NumPy"],
     image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80",
+      "/DeepFake.png",
     link: "https://jacobball317.github.io/DeepFakeDetector/",
     repo: "https://github.com/jacobball317/DeepFakeDetector",
   },
@@ -63,7 +63,7 @@ const PROJECTS = [
       "WireGuard‑gated internal services with internal DNS, segmented Docker networks, and a Grafana/Prom stack.",
     tech: ["Docker", "WireGuard", "Bind9", "Grafana", "Prometheus"],
     image:
-      "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1600&q=80",
+      "Docker.png",
     link: "#",
     repo: "#",
   },
@@ -179,9 +179,9 @@ export default function Portfolio() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="relative"
             >
-              <div className="aspect-[4/3] rounded-2xl overflow-hidden ring-1 ring-white/15 bg-white/5">
+              <div className=" rounded-2xl overflow-hidden ring-1 ring-white/15 bg-white/5">
                 <img
-                  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1600&q=80"
+                  src="/GermanySuit.png"
                   alt="Laptop and code"
                   className="w-full h-full object-cover"
                   loading="eager"

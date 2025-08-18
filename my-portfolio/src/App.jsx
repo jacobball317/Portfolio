@@ -43,7 +43,7 @@ const PROJECTS = [
       "Full‑stack fitness tracker with charts, PR history, and program templates. Built to be fast, offline‑friendly, and easy to use.",
     tech: ["React", "TypeScript", "Node", "PostgreSQL", "Recharts"],
     image:
-      "/RepVault.png",
+      "RepVault.png",
     link: "https://jacobball317.github.io/RepVault/",
     repo: "https://github.com/jacobball317/RepVault",
   },
@@ -53,7 +53,7 @@ const PROJECTS = [
       "Led a team of 4 to develop a lightweight deepfake detection pipeline: face detection, feature extraction, classifier, and temporal consistency module.",
     tech: ["Python", "TensorFlow", "OpenCV", "NumPy"],
     image:
-      "/DeepFake.png",
+      "DeepFake.png",
     link: "https://jacobball317.github.io/DeepFakeDetector/",
     repo: "https://github.com/jacobball317/DeepFakeDetector",
   },
@@ -181,7 +181,7 @@ export default function Portfolio() {
             >
               <div className=" rounded-2xl overflow-hidden ring-1 ring-white/15 bg-white/5">
                 <img
-                  src="/GermanySuit.png"
+                  src="GermanySuit.png"
                   alt="Laptop and code"
                   className="w-full h-full object-cover"
                   loading="eager"
@@ -233,7 +233,7 @@ export default function Portfolio() {
             <h3 className="text-xl font-semibold mb-4">Education</h3>
             <div className="rounded-2xl p-5 ring-1 ring-white/15 bg-white/5 flex items-start gap-4">
               <img 
-                src="/purdue-logo.png"
+                src="purdue-logo.png"
                 alt="Purdue University logo"
                 className="w-12 h-12 object-contain shrink-0"
               />

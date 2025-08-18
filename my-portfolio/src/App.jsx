@@ -131,13 +131,13 @@ export default function Portfolio() {
             <div>
               <div className="inline-flex items-center gap-2 rounded-full pr-3 pl-1 py-1 bg-white/5 ring-1 ring-white/15 mb-6">
                 <span className="inline-grid place-items-center size-6 rounded-full bg-gradient-to-br from-violet-400 to-sky-400 text-black font-bold">JB</span>
-                <span className="text-xs tracking-wide text-white/80">CompSci grad • IT Engineer intern • Builder</span>
+                <span className="text-xs tracking-wide text-white/80">2025 Purdue Computer Science • IT Engineer</span>
               </div>
               <h1 className="text-4xl md:text-6xl font-extrabold leading-tight">
                 Hi, I’m <span className="bg-gradient-to-r from-violet-300 via-sky-300 to-emerald-300 bg-clip-text text-transparent">Jacob Ball</span>.
               </h1>
               <p className="text-white/80 mt-4 md:text-lg">
-                I build practical software and automation. Recent work: enterprise update automation (PowerShell + SCCM), full‑stack apps, and applied ML projects.
+                I’m a recent Purdue Computer Science graduate excited to build a lifelong career in tech. My experience ranges from IT engineering at Ardagh Group to developing full-stack applications and exploring cloud engineering. I’m driven by solving real problems and creating reliable, practical solutions.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <a
@@ -155,7 +155,7 @@ export default function Portfolio() {
                   <Github className="size-4" /> GitHub
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/jacob-ball-0333682a6/"
+                  href="https://www.linkedin.com/in/jacobball317/"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl px-4 py-2 bg-white/10 hover:bg-white/15 ring-1 ring-white/15"
@@ -198,13 +198,14 @@ export default function Portfolio() {
         </motion.div>
       </Section>
 
-      {/* About / Education */}
+            {/* About / Education */}
       <Section id="about" className="">
         <div className="grid lg:grid-cols-3 gap-8">
+          {/* Left: About */}
           <div className="lg:col-span-2">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">About</h2>
             <p className="text-white/80 leading-relaxed">
-              I’m a recent Computer Science graduate from Purdue University who loves building useful things — from automation that makes IT smoother to full‑stack apps and practical ML.
+              I’m a recent Computer Science graduate from Purdue University who loves building useful things — from automation that makes IT smoother to full-stack apps and practical ML.
               I focus on reliability, clarity, and measurable results.
             </p>
             <div className="mt-6 grid sm:grid-cols-2 gap-4">
@@ -227,12 +228,24 @@ export default function Portfolio() {
             </div>
           </div>
 
+          {/* Right: Education */}
           <div className="lg:pl-6">
             <h3 className="text-xl font-semibold mb-4">Education</h3>
-            <div className="rounded-2xl p-5 ring-1 ring-white/15 bg-white/5">
-              <p className="text-white font-medium">Purdue University — B.S. Computer Science</p>
-              <p className="text-white/70 text-sm mt-1">Aug 2020 – May 2025</p>
-              <p className="text-white/70 text-sm mt-2">Minor in Mathematics • Dean’s List 2023–2024</p>
+            <div className="rounded-2xl p-5 ring-1 ring-white/15 bg-white/5 flex items-start gap-4">
+              <img 
+                src="/purdue-logo.png"
+                alt="Purdue University logo"
+                className="w-12 h-12 object-contain shrink-0"
+              />
+              <div>
+                <p className="text-white font-medium">
+                  Purdue University — B.S. Computer Science
+                </p>
+                <p className="text-white/70 text-sm mt-1">Aug 2020 – May 2025</p>
+                <p className="text-white/70 text-sm mt-2">
+                  Minor in Mathematics • Dean’s List 2023–2024
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -364,7 +377,7 @@ export default function Portfolio() {
               href="#"
               className="mt-4 inline-flex items-center gap-2 text-sm rounded-xl px-3 py-2 bg-white/10 hover:bg-white/15 ring-1 ring-white/15"
             >
-              <FileText className="size-4" /> Download resume (placeholder)
+              <FileText className="size-4" /> Download resume
             </a>
           </motion.div>
         </div>
@@ -378,7 +391,7 @@ export default function Portfolio() {
             <a href="https://github.com/jacobball317" target="_blank" rel="noreferrer" className="hover:text-white">
               <Github className="size-4" />
             </a>
-            <a href="https://www.linkedin.com/in/jacob-ball-0333682a6/" target="_blank" rel="noreferrer" className="hover:text-white">
+            <a href="https://www.linkedin.com/in/jacobball317/" target="_blank" rel="noreferrer" className="hover:text-white">
               <Linkedin className="size-4" />
             </a>
             <a href="mailto:jacobball317@gmail.com" className="hover:text-white">
